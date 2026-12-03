@@ -1,0 +1,8 @@
+﻿Observasi,IPK,Keaktifan_Organisasi,Target_Layak,Set
+D1,3.85,1,1,Train
+D2,3.70,1,1,Train
+D3,3.50,1,1,Train
+D4,3.65,0,0,Train
+D5,3.10,1,0,Train
+D6,2.90,0,0,Train
+D_uji,3.60,1,,Test
